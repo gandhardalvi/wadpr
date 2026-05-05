@@ -1,0 +1,65 @@
+```html id="pg1css"
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page 1</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f0f8ff;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        a {
+            display: inline-block;
+            margin: 10px;
+            padding: 10px 15px;
+            text-decoration: none;
+            background-color: #007BFF;
+            color: white;
+            border-radius: 5px;
+        }
+
+        a:hover {
+            background-color: #0056b3;
+        }
+
+        #section2 {
+            margin-top: 300px;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            width: 60%;
+            margin-left: auto;
+            margin-right: auto;
+            box-shadow: 0px 0px 10px gray;
+        }
+    </style>
+
+</head>
+
+<body id="top">
+
+<h1>Welcome to Page 1</h1>
+
+<!-- Navigation to another page -->
+<a href="page2.html">Go to Page 2</a>
+
+<!-- Navigation within the page -->
+<a href="#section2">Go to Section 2</a>
+
+<div id="section2">
+    <h2>Section 2</h2>
+    <p>This is Section 2 inside Page 1.</p>
+
+    <a href="#top">Go to Top</a>
+</div>
+
+</body>
+</html>
+```
